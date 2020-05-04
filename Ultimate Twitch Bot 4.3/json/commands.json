@@ -1,0 +1,318 @@
+{
+  "Version": "1",
+  "Commands": {
+    "Shoutout": {
+      "Keyword": "!shoutout",
+      "Description": "Returns a Twitch link to the target channel. Response Variables: [user], [keyword], [--+*9target], [channel]. Command Example: !shoutout seeingblue",
+      "PositiveResponse": "Check out https://twitch.tv/[target]!",
+      "NegativeResponse": "",
+      "ErrorResponse": "Command not used properly. Ex: [keyword] Viewername",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "channel",
+        "target",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "1"
+    },
+    "AddCmd": {
+      "Keyword": "!addcmd",
+      "Description": "Creates a new custom command. Response Variables: [user], [keyword], [channel]. Command Example: !addcmd !keyword Response",
+      "PositiveResponse": "[user] created a new command.",
+      "NegativeResponse": "A command by this name or keyword already exist.",
+      "ErrorResponse": "Unknown error when adding command.",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "channel",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "DelCmd": {
+      "Keyword": "!delcmd",
+      "Description": "Deletes a custom command. Response Variables: [user], [keyword], [channel]. Command Example: !delcmd Name",
+      "PositiveResponse": "[user] deleted a command.",7
+      "NegativeResponse": "Command was not found.",
+      "ErrorResponse": "Unknown error when deleting command.",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "channel",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "EditCmd": {
+      "Keyword": "!editcmd",
+      "Description": "Edits the response of a command. Response Variables: [user], [cmd]. Command Example: !editcmd Name Response",
+      "PositiveResponse": "[user] edited [cmd] response.",
+      "NegativeResponse": "Command was not found.",
+      "ErrorResponse": "Unknown error when editting command.",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "cmd",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "EditCmdCost": {
+      "Keyword": "!editcmdcost",
+      "Description": "Edits the cost of a command. Response Variables: [user], [cmd]. Command Example: !editcmdcost Name 10",
+      "PositiveResponse": "[user] edited [cmd] cost.",
+      "NegativeResponse": "[cmd] was not found.",
+      "ErrorResponse": "Command not used properly. Ex: [keyword] Name 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "cmd",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "EditCmdCooldown": {
+      "Keyword": "!editcmdcd",
+      "Description": "Edits the cooldown of a command. Response Variables: [user], [cmd]. Command Example: !editcmdcd Name 10",
+      "PositiveResponse": "[user] edited [cmd] cooldown.",
+      "NegativeResponse": "[cmd] was not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] Name 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "cmd",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "EditCmdGlobalCD": {
+      "Keyword": "!editcmdgcd",
+      "Description": "Edits the global cooldown of a command. Response Variables: [user], [cmd]. Command Example: !editcmdgcd Name 10",
+      "PositiveResponse": "[user] edited [cmd] global cooldown.",
+      "NegativeResponse": "[cmd] was not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] Name 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "cmd",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "NewText": {
+      "Keyword": "!newtxt",
+      "Description": "Creates a new text file. Response Variables: [user] [file]. Command Example: !newtxt FileName text-to-include.",
+      "PositiveResponse": "[user] created [file].",
+      "NegativeResponse": "[file] already exist.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] Filename text-to-include",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "file",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "EditText": {
+      "Keyword": "!edittxt",
+      "Description": "Edits [x] line in [x] text file. Response Variables: [user] [file]. Command Example: !edittxt FileName 1 This edits line #1 of the text file.",
+      "PositiveResponse": "[user] edited [file].",
+      "NegativeResponse": "[file] was not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] Filename 1 text-to-overwrite-line-with",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "file",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "Share": {
+      "Keyword": "!share",
+      "Description": "Shares currency from the user to the target. Response Variables: [user] [target] [#] [currency] [keyword]. Command Example: !share <viewername> 10",
+      "PositiveResponse": "[user] shared [#] [currency] with [target].",
+      "NegativeResponse": "[user] does not have enough [currency].",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] <viewername> 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "target",
+        "#",
+        "currency",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "AddCurrency": {
+      "Keyword": "!add",
+      "Description": "Gives currency to the target. Response Variables: [user] [target] [#] [currency] [keyword]. Command Example: !add <viewername> 10",
+      "PositiveResponse": "[user] gives [#] [currency] to [target].",
+      "NegativeResponse": "[target] not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] <viewername> 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "target",
+        "#",
+        "currency",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "RemCurrency": {
+      "Keyword": "!sub",
+      "Description": "Subtracts currency from the target. Response Variables: [user] [target] [#] [currency] [keyword]. Command Example: !sub <viewername> 10",
+      "PositiveResponse": "[user] subtracted [#] [currency] from [target].",
+      "NegativeResponse": "[target] not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] <viewername> 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "target",
+        "#",
+        "currency",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "SetCurrency": {
+      "Keyword": "!set",
+      "Description": "Sets currency for the target. Response Variables: [user] [target] [#] [currency] [keyword]. Command Example: !set <viewername> 10",
+      "PositiveResponse": "[user] set [target] currency to [#] [currency].",
+      "NegativeResponse": "[target] not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] <viewername> 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "target",
+        "#",
+        "currency",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "AddtoGroup": {
+      "Keyword": "!addtogroup",
+      "Description": "Sets currency for the target. Response Variables: [user] [target] [#] [currency] [keyword]. Command Example: !set <viewername> 10",
+      "PositiveResponse": "[user] set [target] currency to [#] [currency].",
+      "NegativeResponse": "[target] not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] <viewername> 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "target",
+        "#",
+        "currency",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    },
+    "RemFromGroup": {
+      "Keyword": "!remfromgroup",
+      "Description": "Sets currency for the target. Response Variables: [user] [target] [#] [currency] [keyword]. Command Example: !set <viewername> 10",
+      "PositiveResponse": "[user] set [target] currency to [#] [currency].",
+      "NegativeResponse": "[target] not found.",
+      "ErrorResponse": "Command was not used properly. Ex: [keyword] <viewername> 10",
+      "Cooldown": "0",
+      "GlobalCooldown": "0",
+      "Cost": "0",
+      "Perms": [],
+      "Variables": [
+        "user",
+        "target",
+        "#",
+        "currency",
+        "keyword"
+      ],
+      "Value": "",
+      "Target": "",
+      "User": "",
+      "Group": "0"
+    }
+  }
+}

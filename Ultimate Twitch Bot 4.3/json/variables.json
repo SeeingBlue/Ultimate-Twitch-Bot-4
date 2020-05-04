@@ -1,0 +1,97 @@
+{
+  "Version": "1",
+  "Variables": {
+    "txt": {
+      "Variable": "txt",
+      "Description": "When only [txt] is used in a response it will be replaced with a random line from the command's text file. [txt+Some Text] will add the specified text to the command's text file. [txt-1] will remove the 1st line of the command's text file. [txt=1] will return the first line of the command's text file."
+    },
+    "run=": {
+      "Variable": "run=",
+      "Description": "When used in a response it will run a specified file."
+    },
+    "txtfile=": {
+      "Variable": "txtfile=",
+      "Description": "When [txtfile=file.txt] is used in a response it will return text from a random line in the specified file. [txtfile=file.txt+Some text] will add Some text to the end of the specified text file. [txtfile=file.txt-1] will remove the 1st line of a specified text file. [txtfile=file.txt=1] will return the 1st line of a specified text file."
+    },
+    "url=": {
+      "Variable": "url=",
+      "Description": "When used in a response it will return the text from a URL."
+    },
+    "balance": {
+      "Variable": "balance",
+      "Description": "When used in a response it will return the balance of the command user or a target if one is specified."
+    },
+    "groups": {
+      "Variable": "groups",
+      "Description": "When used in a response it will return the groups of the command user or a target if one is specified."
+    },
+    "target": {
+      "Variable": "target",
+      "Description": "When used in a response it will return the target of the command."
+    },
+    "value": {
+      "Variable": "value",
+      "Description": "When used in a response it will return the value stored within the command."
+    },
+    "uptime": {
+      "Variable": "uptime",
+      "Description": "When used in a response it will return the channel's uptime if it is live."
+    },
+    "user": {
+      "Variable": "user",
+      "Description": "When used in a response it will return the name of who used the command."
+    },
+    "currency": {
+      "Variable": "currency",
+      "Description": "When used in a response it will return the name of the currency if used by itself, or change the value of the user/target if used with '+', '-', or '='. Example: [currency+[value]]"
+    },
+    "#": {
+      "Variable": "#",
+      "Description": "When used in a response it will return any value that was used in the command."
+    },
+    "group": {
+      "Variable": "group",
+      "Description": "When used in a response it will return the name of a group referenced in the command."
+    },
+    "channel": {
+      "Variable": "channel",
+      "Description": "When used in a response it will return the name of the broadcaster channel."
+    },
+    "bot": {
+      "Variable": "bot",
+      "Description": "When used in a response it will return the name of the bot."
+    },
+    "time": {
+      "Variable": "time",
+      "Description": "When used in a response it will return the a length of time."
+    },
+    "top10": {
+      "Variable": "top10",
+      "Description": "When used in a response it will return a top10 list of the content that was requested."
+    },
+    "cmd": {
+      "Variable": "cmd",
+      "Description": "When used in a response it will return the command name that was referenced in a command."
+    },
+    "keyword": {
+      "Variable": "keyword",
+      "Description": "When used in a response it will return the keyword that was referenced in a command"
+    },
+    "rndtarget": {
+      "Variable": "rndtarget",
+      "Description": "When used in a response it will return a random online viewer."
+    },
+    "title": {
+      "Variable": "title",
+      "Description": "When used in a response it will return the title of the channel."
+    },
+    "game": {
+      "Variable": "game",
+      "Description": "When used in a response it will return game of the channel."
+    },
+    "rnd:": {
+      "Variable": "rnd:",
+      "Description": "Used to generate a random number."
+    }
+  }
+}
