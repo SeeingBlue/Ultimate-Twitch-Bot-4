@@ -681,7 +681,7 @@ Public Class Channel
                                 UndoHoldings(cmd.Cost, sender)
                                 Return cmd.FormattedMsg(cmd.ErrorResponse, sender)
                             End If
-                        Case "RemCurrency"
+                        Case "DelCurrency"
                             If spltMsg.Count = 3 Then
                                 If Not Commands.ContainsKey(spltMsg(1)) Then
                                     Return RemCurrency(cmd, msg, sender)
@@ -717,7 +717,7 @@ Public Class Channel
                                 UndoHoldings(cmd.Cost, sender)
                                 Return cmd.FormattedMsg(cmd.ErrorResponse, sender)
                             End If
-                        Case "RemfromGroup"
+                        Case "DelfromGroup"
                             If spltMsg.Count = 3 Then
                                 If Not Commands.ContainsKey(spltMsg(1)) Then
                                     Return RemfromGroup(cmd, msg, sender)

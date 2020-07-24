@@ -511,6 +511,50 @@ Public Class frmMain
         Chan.OpenViewerAccounts()
     End Sub
 
+    Private Sub picLogo_Click(sender As Object, e As EventArgs) Handles picLogo.Click
+        Process.Start("https://twitch.tv/" & Chan.vCaster.login)
+    End Sub
+
+    Private Sub mnuStreamInfo_Click(sender As Object, e As EventArgs) Handles mnuStreamInfo.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stream-info
+    End Sub
+
+    Private Sub mnuStreamHealth_Click(sender As Object, e As EventArgs) Handles mnuStreamHealth.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stream-health
+    End Sub
+
+    Private Sub mnuStreamPreview_Click(sender As Object, e As EventArgs) Handles mnuStreamPreview.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/video-preview
+    End Sub
+
+    Private Sub mnuStreamMarkers_Click(sender As Object, e As EventArgs) Handles mnuStreamMarkers.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stream-marker
+    End Sub
+
+    Private Sub mnuStreamStats_Click(sender As Object, e As EventArgs) Handles mnuStreamStats.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stats
+    End Sub
+
+    Private Sub mnuStreamChat_Click(sender As Object, e As EventArgs) Handles mnuStreamChat.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/chat
+    End Sub
+
+    Private Sub mnuStreamRaidHost_Click(sender As Object, e As EventArgs) Handles mnuStreamRaidHost.Click
+        'https://www.twitch.tv/popout/seeingblue/dashboard/live/collab
+    End Sub
+
+    Private Sub mnuCurrencyRates_Click(sender As Object, e As EventArgs)
+        Chan.OpenCurrencyRates()
+    End Sub
+
+    Private Sub mnuDevDash_Click(sender As Object, e As EventArgs) Handles mnuDevDash.Click
+        Chan.OpenDevDash()
+    End Sub
+
+    Private Sub mnuCommands_Click(sender As Object, e As EventArgs) Handles mnuCommands.Click
+        Chan.OpenCommands()
+    End Sub
+
 #End Region
 
 #Region "Caster"
@@ -601,7 +645,6 @@ Public Class frmMain
 #End Region
 
 #Region "Bot"
-
     Private Sub ConnectBotAccount()
         botClient = New TwitchConnection(Chan.vBot.login, Chan.vBot.oauth, ChatEdgeCluster.Aws, 6697, New String(2) {"twitch.tv/tags", "twitch.tv/commands", "twitch.tv/membership"}, 1500, True)
         Threading.Thread.Sleep(350)
@@ -1487,50 +1530,6 @@ Public Class frmMain
     Private Sub bgSub_FollowCheck_RunWorkerCompleted(sender As Object, e As ComponentModel.RunWorkerCompletedEventArgs) Handles bgFullLoad.RunWorkerCompleted
         ChangeStatusStripTextandForecolor(MainSystemStatus, "lblSystemStatus", "Connecting to IRC...", ttMain, Color.LimeGreen)
         ConnectCasterAccount()
-    End Sub
-
-    Private Sub picLogo_Click(sender As Object, e As EventArgs) Handles picLogo.Click
-        Process.Start("https://twitch.tv/" & Chan.vCaster.login)
-    End Sub
-
-    Private Sub mnuStreamInfo_Click(sender As Object, e As EventArgs) Handles mnuStreamInfo.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stream-info
-    End Sub
-
-    Private Sub mnuStreamHealth_Click(sender As Object, e As EventArgs) Handles mnuStreamHealth.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stream-health
-    End Sub
-
-    Private Sub mnuStreamPreview_Click(sender As Object, e As EventArgs) Handles mnuStreamPreview.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/video-preview
-    End Sub
-
-    Private Sub mnuStreamMarkers_Click(sender As Object, e As EventArgs) Handles mnuStreamMarkers.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stream-marker
-    End Sub
-
-    Private Sub mnuStreamStats_Click(sender As Object, e As EventArgs) Handles mnuStreamStats.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/stats
-    End Sub
-
-    Private Sub mnuStreamChat_Click(sender As Object, e As EventArgs) Handles mnuStreamChat.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/chat
-    End Sub
-
-    Private Sub mnuStreamRaidHost_Click(sender As Object, e As EventArgs) Handles mnuStreamRaidHost.Click
-        'https://www.twitch.tv/popout/seeingblue/dashboard/live/collab
-    End Sub
-
-    Private Sub mnuCurrencyRates_Click(sender As Object, e As EventArgs)
-        Chan.OpenCurrencyRates()
-    End Sub
-
-    Private Sub mnuDevDash_Click(sender As Object, e As EventArgs) Handles mnuDevDash.Click
-        Chan.OpenDevDash()
-    End Sub
-
-    Private Sub mnuCommands_Click(sender As Object, e As EventArgs) Handles mnuCommands.Click
-        Chan.OpenCommands
     End Sub
 
     Private Sub bgMsgs_DoWork(sender As Object, e As ComponentModel.DoWorkEventArgs) Handles bgMsgs.DoWork
