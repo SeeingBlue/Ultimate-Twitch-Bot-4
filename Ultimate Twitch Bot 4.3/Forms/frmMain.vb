@@ -553,6 +553,7 @@ Public Class frmMain
 
     Private Sub mnuCommands_Click(sender As Object, e As EventArgs) Handles mnuCommands.Click
         Chan.OpenCommands()
+
     End Sub
 
 #End Region
@@ -1555,5 +1556,12 @@ Public Class frmMain
             Threading.Thread.Sleep(1000)
         Loop
         e.Cancel = True
+    End Sub
+
+    Private Sub mnuCurrencyRates_Click_1(sender As Object, e As EventArgs) Handles mnuCurrencyRates.Click
+
+
+        Chan.OpenCurrencyRates()
+
     End Sub
 End Class

@@ -391,41 +391,41 @@ Partial Class frmMain
         '
         Me.ConnectToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuConnect, Me.mnuDisconnect, Me.ToolStripSeparator4, Me.mnuTwitchAccs, Me.ToolStripSeparator5, Me.mnuExit})
         Me.ConnectToolStripMenuItem.Name = "ConnectToolStripMenuItem"
-        Me.ConnectToolStripMenuItem.Size = New System.Drawing.Size(54, 20)
+        Me.ConnectToolStripMenuItem.Size = New System.Drawing.Size(53, 20)
         Me.ConnectToolStripMenuItem.Text = "&Twitch"
         '
         'mnuConnect
         '
         Me.mnuConnect.Name = "mnuConnect"
-        Me.mnuConnect.Size = New System.Drawing.Size(162, 22)
+        Me.mnuConnect.Size = New System.Drawing.Size(180, 22)
         Me.mnuConnect.Text = "&Connect"
         '
         'mnuDisconnect
         '
         Me.mnuDisconnect.Name = "mnuDisconnect"
-        Me.mnuDisconnect.Size = New System.Drawing.Size(162, 22)
+        Me.mnuDisconnect.Size = New System.Drawing.Size(180, 22)
         Me.mnuDisconnect.Text = "&Disconnect"
         '
         'ToolStripSeparator4
         '
         Me.ToolStripSeparator4.Name = "ToolStripSeparator4"
-        Me.ToolStripSeparator4.Size = New System.Drawing.Size(159, 6)
+        Me.ToolStripSeparator4.Size = New System.Drawing.Size(177, 6)
         '
         'mnuTwitchAccs
         '
         Me.mnuTwitchAccs.Name = "mnuTwitchAccs"
-        Me.mnuTwitchAccs.Size = New System.Drawing.Size(162, 22)
+        Me.mnuTwitchAccs.Size = New System.Drawing.Size(180, 22)
         Me.mnuTwitchAccs.Text = "Twitch &Accounts"
         '
         'ToolStripSeparator5
         '
         Me.ToolStripSeparator5.Name = "ToolStripSeparator5"
-        Me.ToolStripSeparator5.Size = New System.Drawing.Size(159, 6)
+        Me.ToolStripSeparator5.Size = New System.Drawing.Size(177, 6)
         '
         'mnuExit
         '
         Me.mnuExit.Name = "mnuExit"
-        Me.mnuExit.Size = New System.Drawing.Size(162, 22)
+        Me.mnuExit.Size = New System.Drawing.Size(180, 22)
         Me.mnuExit.Text = "E&xit"
         '
         'ChannelsToolStripMenuItem
@@ -438,111 +438,111 @@ Partial Class frmMain
         'mnuAccounts
         '
         Me.mnuAccounts.Name = "mnuAccounts"
-        Me.mnuAccounts.Size = New System.Drawing.Size(162, 22)
+        Me.mnuAccounts.Size = New System.Drawing.Size(180, 22)
         Me.mnuAccounts.Text = "Online Accounts"
         '
         'OptionsToolStripMenuItem
         '
         Me.OptionsToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuCurrencyRates, Me.mnuCommands, Me.NotificationsToolStripMenuItem, Me.FollowerCheckToolStripMenuItem})
         Me.OptionsToolStripMenuItem.Name = "OptionsToolStripMenuItem"
-        Me.OptionsToolStripMenuItem.Size = New System.Drawing.Size(162, 22)
+        Me.OptionsToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.OptionsToolStripMenuItem.Text = "Options"
         '
         'mnuCurrencyRates
         '
         Me.mnuCurrencyRates.Name = "mnuCurrencyRates"
-        Me.mnuCurrencyRates.Size = New System.Drawing.Size(155, 22)
+        Me.mnuCurrencyRates.Size = New System.Drawing.Size(180, 22)
         Me.mnuCurrencyRates.Text = "Currency Rates"
         '
         'mnuCommands
         '
         Me.mnuCommands.Name = "mnuCommands"
-        Me.mnuCommands.Size = New System.Drawing.Size(155, 22)
+        Me.mnuCommands.Size = New System.Drawing.Size(180, 22)
         Me.mnuCommands.Text = "Commands"
         '
         'NotificationsToolStripMenuItem
         '
         Me.NotificationsToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.AllNotiticationToolStripMenuItem, Me.ToolStripSeparator10, Me.FollowerToolStripMenuItem, Me.HostToolStripMenuItem, Me.SubToolStripMenuItem, Me.ResubToolStripMenuItem, Me.GIftedSubToolStripMenuItem, Me.mnuDonation, Me.NewChatterToolStripMenuItem, Me.RaidToolStripMenuItem, Me.CommunityGiftToolStripMenuItem, Me.BitsToolStripMenuItem, Me.BitsTierUpgradeToolStripMenuItem, Me.GiftRenewalToolStripMenuItem, Me.ToolStripSeparator9, Me.mnuNotiClearAll})
         Me.NotificationsToolStripMenuItem.Name = "NotificationsToolStripMenuItem"
-        Me.NotificationsToolStripMenuItem.Size = New System.Drawing.Size(155, 22)
+        Me.NotificationsToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.NotificationsToolStripMenuItem.Text = "&Notifications"
         '
         'AllNotiticationToolStripMenuItem
         '
         Me.AllNotiticationToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuNotiAllOn, Me.mnuNotiAllOff, Me.ToolStripSeparator3, Me.mnuAllColor, Me.mnuRestoreDefault})
         Me.AllNotiticationToolStripMenuItem.Name = "AllNotiticationToolStripMenuItem"
-        Me.AllNotiticationToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.AllNotiticationToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.AllNotiticationToolStripMenuItem.Text = "All Notifications"
         '
         'mnuNotiAllOn
         '
         Me.mnuNotiAllOn.Name = "mnuNotiAllOn"
-        Me.mnuNotiAllOn.Size = New System.Drawing.Size(159, 22)
+        Me.mnuNotiAllOn.Size = New System.Drawing.Size(180, 22)
         Me.mnuNotiAllOn.Text = "On"
         '
         'mnuNotiAllOff
         '
         Me.mnuNotiAllOff.Name = "mnuNotiAllOff"
-        Me.mnuNotiAllOff.Size = New System.Drawing.Size(159, 22)
+        Me.mnuNotiAllOff.Size = New System.Drawing.Size(180, 22)
         Me.mnuNotiAllOff.Text = "Off"
         '
         'ToolStripSeparator3
         '
         Me.ToolStripSeparator3.Name = "ToolStripSeparator3"
-        Me.ToolStripSeparator3.Size = New System.Drawing.Size(156, 6)
+        Me.ToolStripSeparator3.Size = New System.Drawing.Size(177, 6)
         '
         'mnuAllColor
         '
         Me.mnuAllColor.Name = "mnuAllColor"
-        Me.mnuAllColor.Size = New System.Drawing.Size(159, 22)
+        Me.mnuAllColor.Size = New System.Drawing.Size(180, 22)
         Me.mnuAllColor.Text = "Set Color"
         '
         'mnuRestoreDefault
         '
         Me.mnuRestoreDefault.Name = "mnuRestoreDefault"
-        Me.mnuRestoreDefault.Size = New System.Drawing.Size(159, 22)
+        Me.mnuRestoreDefault.Size = New System.Drawing.Size(180, 22)
         Me.mnuRestoreDefault.Text = "Restore Defaults"
         '
         'ToolStripSeparator10
         '
         Me.ToolStripSeparator10.Name = "ToolStripSeparator10"
-        Me.ToolStripSeparator10.Size = New System.Drawing.Size(161, 6)
+        Me.ToolStripSeparator10.Size = New System.Drawing.Size(177, 6)
         '
         'FollowerToolStripMenuItem
         '
         Me.FollowerToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuFollowerOn, Me.mnuFollowerOff, Me.ToolStripSeparator11, Me.mnuFollowerColor})
         Me.FollowerToolStripMenuItem.Name = "FollowerToolStripMenuItem"
-        Me.FollowerToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.FollowerToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.FollowerToolStripMenuItem.Text = "Follower"
         '
         'mnuFollowerOn
         '
         Me.mnuFollowerOn.Name = "mnuFollowerOn"
-        Me.mnuFollowerOn.Size = New System.Drawing.Size(122, 22)
+        Me.mnuFollowerOn.Size = New System.Drawing.Size(180, 22)
         Me.mnuFollowerOn.Text = "On"
         '
         'mnuFollowerOff
         '
         Me.mnuFollowerOff.Name = "mnuFollowerOff"
-        Me.mnuFollowerOff.Size = New System.Drawing.Size(122, 22)
+        Me.mnuFollowerOff.Size = New System.Drawing.Size(180, 22)
         Me.mnuFollowerOff.Text = "Off"
         '
         'ToolStripSeparator11
         '
         Me.ToolStripSeparator11.Name = "ToolStripSeparator11"
-        Me.ToolStripSeparator11.Size = New System.Drawing.Size(119, 6)
+        Me.ToolStripSeparator11.Size = New System.Drawing.Size(177, 6)
         '
         'mnuFollowerColor
         '
         Me.mnuFollowerColor.Name = "mnuFollowerColor"
-        Me.mnuFollowerColor.Size = New System.Drawing.Size(122, 22)
+        Me.mnuFollowerColor.Size = New System.Drawing.Size(180, 22)
         Me.mnuFollowerColor.Text = "Set Color"
         '
         'HostToolStripMenuItem
         '
         Me.HostToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuHostOn, Me.mnuHostOff, Me.ToolStripSeparator15, Me.mnuHostSetColor})
         Me.HostToolStripMenuItem.Name = "HostToolStripMenuItem"
-        Me.HostToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.HostToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.HostToolStripMenuItem.Text = "Host"
         '
         'mnuHostOn
@@ -572,7 +572,7 @@ Partial Class frmMain
         '
         Me.SubToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuSubOn, Me.mnuSubOff, Me.ToolStripSeparator6, Me.mnuSubColor})
         Me.SubToolStripMenuItem.Name = "SubToolStripMenuItem"
-        Me.SubToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.SubToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.SubToolStripMenuItem.Text = "Sub"
         '
         'mnuSubOn
@@ -602,7 +602,7 @@ Partial Class frmMain
         '
         Me.ResubToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuResubOn, Me.mnuResubOff, Me.ToolStripSeparator7, Me.mnuResubColor})
         Me.ResubToolStripMenuItem.Name = "ResubToolStripMenuItem"
-        Me.ResubToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.ResubToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.ResubToolStripMenuItem.Text = "Resub"
         '
         'mnuResubOn
@@ -632,7 +632,7 @@ Partial Class frmMain
         '
         Me.GIftedSubToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuGiftSubOn, Me.mnuGiftSubOff, Me.ToolStripSeparator8, Me.mnuGiftColor})
         Me.GIftedSubToolStripMenuItem.Name = "GIftedSubToolStripMenuItem"
-        Me.GIftedSubToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.GIftedSubToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.GIftedSubToolStripMenuItem.Text = "Gifted Sub"
         '
         'mnuGiftSubOn
@@ -662,7 +662,7 @@ Partial Class frmMain
         '
         Me.mnuDonation.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuDonationOn, Me.mnuDonationOff, Me.ToolStripSeparator14, Me.mnuDonationColor})
         Me.mnuDonation.Name = "mnuDonation"
-        Me.mnuDonation.Size = New System.Drawing.Size(164, 22)
+        Me.mnuDonation.Size = New System.Drawing.Size(180, 22)
         Me.mnuDonation.Text = "Donation"
         '
         'mnuDonationOn
@@ -692,7 +692,7 @@ Partial Class frmMain
         '
         Me.NewChatterToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuNewOn, Me.mnuNewOff, Me.ToolStripSeparator13, Me.mnuNewColor})
         Me.NewChatterToolStripMenuItem.Name = "NewChatterToolStripMenuItem"
-        Me.NewChatterToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.NewChatterToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.NewChatterToolStripMenuItem.Text = "New Chatter"
         '
         'mnuNewOn
@@ -722,7 +722,7 @@ Partial Class frmMain
         '
         Me.RaidToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuRaidOn, Me.mnuRaidOff, Me.ToolStripSeparator12, Me.mnuRaidColor})
         Me.RaidToolStripMenuItem.Name = "RaidToolStripMenuItem"
-        Me.RaidToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.RaidToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.RaidToolStripMenuItem.Text = "Raid"
         '
         'mnuRaidOn
@@ -752,7 +752,7 @@ Partial Class frmMain
         '
         Me.CommunityGiftToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuCommunityGiftsOn, Me.mnuCommunityGIftsOff, Me.ToolStripSeparator17, Me.mnuCommunityGiftsColor})
         Me.CommunityGiftToolStripMenuItem.Name = "CommunityGiftToolStripMenuItem"
-        Me.CommunityGiftToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.CommunityGiftToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.CommunityGiftToolStripMenuItem.Text = "Community Gift"
         '
         'mnuCommunityGiftsOn
@@ -782,7 +782,7 @@ Partial Class frmMain
         '
         Me.BitsToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuBitsOn, Me.mnuBitsOff, Me.ToolStripSeparator16, Me.mnuBitsColor})
         Me.BitsToolStripMenuItem.Name = "BitsToolStripMenuItem"
-        Me.BitsToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.BitsToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.BitsToolStripMenuItem.Text = "Bits"
         '
         'mnuBitsOn
@@ -812,7 +812,7 @@ Partial Class frmMain
         '
         Me.BitsTierUpgradeToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuBitsTierOn, Me.mnuBitsTierOff, Me.ToolStripSeparator18, Me.mnuBitsTierColor})
         Me.BitsTierUpgradeToolStripMenuItem.Name = "BitsTierUpgradeToolStripMenuItem"
-        Me.BitsTierUpgradeToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.BitsTierUpgradeToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.BitsTierUpgradeToolStripMenuItem.Text = "Bits Tier Upgrade"
         '
         'mnuBitsTierOn
@@ -842,7 +842,7 @@ Partial Class frmMain
         '
         Me.GiftRenewalToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuGiftUpdateOn, Me.mnuGiftUpgradeOff, Me.ToolStripSeparator19, Me.mnuGiftUpgradeColor})
         Me.GiftRenewalToolStripMenuItem.Name = "GiftRenewalToolStripMenuItem"
-        Me.GiftRenewalToolStripMenuItem.Size = New System.Drawing.Size(164, 22)
+        Me.GiftRenewalToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.GiftRenewalToolStripMenuItem.Text = "Gift Renewal"
         '
         'mnuGiftUpdateOn
@@ -871,37 +871,37 @@ Partial Class frmMain
         'ToolStripSeparator9
         '
         Me.ToolStripSeparator9.Name = "ToolStripSeparator9"
-        Me.ToolStripSeparator9.Size = New System.Drawing.Size(161, 6)
+        Me.ToolStripSeparator9.Size = New System.Drawing.Size(177, 6)
         '
         'mnuNotiClearAll
         '
         Me.mnuNotiClearAll.Name = "mnuNotiClearAll"
-        Me.mnuNotiClearAll.Size = New System.Drawing.Size(164, 22)
+        Me.mnuNotiClearAll.Size = New System.Drawing.Size(180, 22)
         Me.mnuNotiClearAll.Text = "Clear All"
         '
         'FollowerCheckToolStripMenuItem
         '
         Me.FollowerCheckToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuFollowCheckOn, Me.mnuFollowCheckOff, Me.ToolStripSeparator20})
         Me.FollowerCheckToolStripMenuItem.Name = "FollowerCheckToolStripMenuItem"
-        Me.FollowerCheckToolStripMenuItem.Size = New System.Drawing.Size(155, 22)
+        Me.FollowerCheckToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.FollowerCheckToolStripMenuItem.Text = "&Follower Check"
         '
         'mnuFollowCheckOn
         '
         Me.mnuFollowCheckOn.Name = "mnuFollowCheckOn"
-        Me.mnuFollowCheckOn.Size = New System.Drawing.Size(91, 22)
+        Me.mnuFollowCheckOn.Size = New System.Drawing.Size(180, 22)
         Me.mnuFollowCheckOn.Text = "&On"
         '
         'mnuFollowCheckOff
         '
         Me.mnuFollowCheckOff.Name = "mnuFollowCheckOff"
-        Me.mnuFollowCheckOff.Size = New System.Drawing.Size(91, 22)
+        Me.mnuFollowCheckOff.Size = New System.Drawing.Size(180, 22)
         Me.mnuFollowCheckOff.Text = "O&ff"
         '
         'ToolStripSeparator20
         '
         Me.ToolStripSeparator20.Name = "ToolStripSeparator20"
-        Me.ToolStripSeparator20.Size = New System.Drawing.Size(88, 6)
+        Me.ToolStripSeparator20.Size = New System.Drawing.Size(177, 6)
         '
         'ModToolStripMenuItem
         '
@@ -913,77 +913,77 @@ Partial Class frmMain
         'mnuTimeout
         '
         Me.mnuTimeout.Name = "mnuTimeout"
-        Me.mnuTimeout.Size = New System.Drawing.Size(175, 22)
+        Me.mnuTimeout.Size = New System.Drawing.Size(180, 22)
         Me.mnuTimeout.Text = "Timeout by Name"
         '
         'mnuBan
         '
         Me.mnuBan.Name = "mnuBan"
-        Me.mnuBan.Size = New System.Drawing.Size(175, 22)
+        Me.mnuBan.Size = New System.Drawing.Size(180, 22)
         Me.mnuBan.Text = "Ban by Name"
         '
         'mnuUnban
         '
         Me.mnuUnban.Name = "mnuUnban"
-        Me.mnuUnban.Size = New System.Drawing.Size(175, 22)
+        Me.mnuUnban.Size = New System.Drawing.Size(180, 22)
         Me.mnuUnban.Text = "Unban by Name"
         '
         'ToolStripSeparator1
         '
         Me.ToolStripSeparator1.Name = "ToolStripSeparator1"
-        Me.ToolStripSeparator1.Size = New System.Drawing.Size(172, 6)
+        Me.ToolStripSeparator1.Size = New System.Drawing.Size(177, 6)
         '
         'mnuHost
         '
         Me.mnuHost.Name = "mnuHost"
-        Me.mnuHost.Size = New System.Drawing.Size(175, 22)
+        Me.mnuHost.Size = New System.Drawing.Size(180, 22)
         Me.mnuHost.Text = "Host by Name"
         '
         'mnuRaid
         '
         Me.mnuRaid.Name = "mnuRaid"
-        Me.mnuRaid.Size = New System.Drawing.Size(175, 22)
+        Me.mnuRaid.Size = New System.Drawing.Size(180, 22)
         Me.mnuRaid.Text = "Raid by Name"
         '
         'mnuSubOnly
         '
         Me.mnuSubOnly.Name = "mnuSubOnly"
-        Me.mnuSubOnly.Size = New System.Drawing.Size(175, 22)
+        Me.mnuSubOnly.Size = New System.Drawing.Size(180, 22)
         Me.mnuSubOnly.Text = "Sub Only Toggle"
         '
         'mnuSlowMode
         '
         Me.mnuSlowMode.Name = "mnuSlowMode"
-        Me.mnuSlowMode.Size = New System.Drawing.Size(175, 22)
+        Me.mnuSlowMode.Size = New System.Drawing.Size(180, 22)
         Me.mnuSlowMode.Text = "Slow Mode Toggle"
         '
         'mnuFollowerOnly
         '
         Me.mnuFollowerOnly.Name = "mnuFollowerOnly"
-        Me.mnuFollowerOnly.Size = New System.Drawing.Size(175, 22)
+        Me.mnuFollowerOnly.Size = New System.Drawing.Size(180, 22)
         Me.mnuFollowerOnly.Text = "Follower Mode"
         '
         'mnuR9KMode
         '
         Me.mnuR9KMode.Name = "mnuR9KMode"
-        Me.mnuR9KMode.Size = New System.Drawing.Size(175, 22)
+        Me.mnuR9KMode.Size = New System.Drawing.Size(180, 22)
         Me.mnuR9KMode.Text = "R9K Toggle"
         '
         'mnuEmoteOnly
         '
         Me.mnuEmoteOnly.Name = "mnuEmoteOnly"
-        Me.mnuEmoteOnly.Size = New System.Drawing.Size(175, 22)
+        Me.mnuEmoteOnly.Size = New System.Drawing.Size(180, 22)
         Me.mnuEmoteOnly.Text = "Emote Only Toggle"
         '
         'ToolStripSeparator2
         '
         Me.ToolStripSeparator2.Name = "ToolStripSeparator2"
-        Me.ToolStripSeparator2.Size = New System.Drawing.Size(172, 6)
+        Me.ToolStripSeparator2.Size = New System.Drawing.Size(177, 6)
         '
         'mnuClearChat
         '
         Me.mnuClearChat.Name = "mnuClearChat"
-        Me.mnuClearChat.Size = New System.Drawing.Size(175, 22)
+        Me.mnuClearChat.Size = New System.Drawing.Size(180, 22)
         Me.mnuClearChat.Text = "Clear Chat"
         '
         'HelpToolStripMenuItem
@@ -996,26 +996,26 @@ Partial Class frmMain
         'mnuHomePage
         '
         Me.mnuHomePage.Name = "mnuHomePage"
-        Me.mnuHomePage.Size = New System.Drawing.Size(133, 22)
+        Me.mnuHomePage.Size = New System.Drawing.Size(180, 22)
         Me.mnuHomePage.Text = "&Homepage"
         '
         'mnuDiscord
         '
         Me.mnuDiscord.Name = "mnuDiscord"
-        Me.mnuDiscord.Size = New System.Drawing.Size(133, 22)
+        Me.mnuDiscord.Size = New System.Drawing.Size(180, 22)
         Me.mnuDiscord.Text = "&Discord"
         '
         'mnuAbout
         '
         Me.mnuAbout.Name = "mnuAbout"
-        Me.mnuAbout.Size = New System.Drawing.Size(133, 22)
+        Me.mnuAbout.Size = New System.Drawing.Size(180, 22)
         Me.mnuAbout.Text = "&About"
         '
         'DevMenuToolStripMenuItem
         '
         Me.DevMenuToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.mnuTestNotify, Me.mnuSetCustomChannel, Me.mnuDevDash})
         Me.DevMenuToolStripMenuItem.Name = "DevMenuToolStripMenuItem"
-        Me.DevMenuToolStripMenuItem.Size = New System.Drawing.Size(133, 22)
+        Me.DevMenuToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.DevMenuToolStripMenuItem.Text = "Dev Menu"
         '
         'mnuTestNotify
@@ -1055,43 +1055,43 @@ Partial Class frmMain
         'mnuStreamInfo
         '
         Me.mnuStreamInfo.Name = "mnuStreamInfo"
-        Me.mnuStreamInfo.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamInfo.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamInfo.Text = "Information"
         '
         'mnuStreamHealth
         '
         Me.mnuStreamHealth.Name = "mnuStreamHealth"
-        Me.mnuStreamHealth.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamHealth.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamHealth.Text = "Health"
         '
         'mnuStreamPreview
         '
         Me.mnuStreamPreview.Name = "mnuStreamPreview"
-        Me.mnuStreamPreview.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamPreview.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamPreview.Text = "Preview"
         '
         'mnuStreamMarkers
         '
         Me.mnuStreamMarkers.Name = "mnuStreamMarkers"
-        Me.mnuStreamMarkers.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamMarkers.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamMarkers.Text = "Markers"
         '
         'mnuStreamStats
         '
         Me.mnuStreamStats.Name = "mnuStreamStats"
-        Me.mnuStreamStats.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamStats.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamStats.Text = "Stats"
         '
         'mnuStreamChat
         '
         Me.mnuStreamChat.Name = "mnuStreamChat"
-        Me.mnuStreamChat.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamChat.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamChat.Text = "Chat"
         '
         'mnuStreamRaidHost
         '
         Me.mnuStreamRaidHost.Name = "mnuStreamRaidHost"
-        Me.mnuStreamRaidHost.Size = New System.Drawing.Size(148, 22)
+        Me.mnuStreamRaidHost.Size = New System.Drawing.Size(180, 22)
         Me.mnuStreamRaidHost.Text = "Raid and Host"
         '
         'MainBotStatus

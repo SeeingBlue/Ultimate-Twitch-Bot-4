@@ -39,6 +39,10 @@
         chan.iCurrency.BitRate = numBitCurrency.Value
         chan.iCurrency.ChatRate = numChatCurrency.Value
     End Sub
+
+    Private Sub frmCurrency_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+    End Sub
 End Class
 
 Public Class Currency
