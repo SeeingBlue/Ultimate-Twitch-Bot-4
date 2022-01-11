@@ -22,7 +22,7 @@ Public Class API
 
     Private Function APICall(url As String, oauth As String, sender As String) As String
         Dim wc As New WebClient
-        wc.Headers.Add("Client-Id", Client_ID)
+        wc.Headers.Add("Client-ID", Client_ID)
         wc.Headers.Add("Authorization", "Bearer " & oauth)
         Dim elapsed = Now.Subtract(lastapi)
         If Not elapsed >= New TimeSpan(0, 0, 0, 1, 100) Then
