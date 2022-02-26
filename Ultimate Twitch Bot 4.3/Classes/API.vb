@@ -388,6 +388,12 @@ Public Class API
             viewers.Add(v.login, v)
         Next
 
+        For Each user As String In root("chatters")("broadcaster")
+            Dim v As New Viewer
+            v.login = user
+            viewers.Add(v.login, v)
+        Next
+
         For Each user As String In root("chatters")("moderators")
             Dim v As New Viewer
             v._mod = True

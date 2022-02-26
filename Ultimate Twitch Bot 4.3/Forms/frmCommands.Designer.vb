@@ -85,6 +85,7 @@ Partial Class frmCommands
         ListViewGroup4.Name = "lvgCustom"
         Me.lvCommands.Groups.AddRange(New System.Windows.Forms.ListViewGroup() {ListViewGroup1, ListViewGroup2, ListViewGroup3, ListViewGroup4})
         Me.lvCommands.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None
+        Me.lvCommands.HideSelection = False
         Me.lvCommands.Location = New System.Drawing.Point(12, 28)
         Me.lvCommands.MultiSelect = False
         Me.lvCommands.Name = "lvCommands"
@@ -291,7 +292,7 @@ Partial Class frmCommands
         Me.btnVariables.Size = New System.Drawing.Size(96, 23)
         Me.btnVariables.TabIndex = 9
         Me.btnVariables.Text = "Variables"
-        Me.ttMain.SetToolTip(Me.btnVariables, "List of vaiable of selected command.")
+        Me.ttMain.SetToolTip(Me.btnVariables, "List of variables for selected command.")
         Me.btnVariables.UseVisualStyleBackColor = False
         '
         'txtnResponse
