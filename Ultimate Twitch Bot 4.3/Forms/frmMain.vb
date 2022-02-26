@@ -473,7 +473,7 @@ Public Class frmMain
     End Sub
 
     Private Sub mnuSetCustomChannel_Click(sender As Object, e As EventArgs) Handles mnuSetCustomChannel.Click
-        Dim _name As String = InputBox("Channel Name")
+        Dim _name As String = InputBox("Channel Name").ToLower
         Chan.vCaster.login = _name
         Chan.vCaster.fakelogin = True
         Chan.vBot.login = _name
@@ -1546,24 +1546,20 @@ Public Class frmMain
     Private Sub bgMsgs_DoWork(sender As Object, e As ComponentModel.DoWorkEventArgs) Handles bgMsgs.DoWork
         Do While bgMain.CancellationPending = False
             'Outgoing Message Queue
-            If bgMain.CancellationPending = False Then
-                If Not Chan.OutgoingMsgQueue.IsEmpty Then
-                    Dim limit As Decimal = 0
-                    If Chan.vBot._mod = True Then
-                        limit = 301
-                    Else
-                        limit = 1501
-                    End If
-                    For Each msg In Chan.OutgoingMsgQueue.ToList
-                        botClient.SendMessage("#" & Chan.vCaster.login, msg)
-                        Chan.OutgoingMsgQueue.TryDequeue(msg)
-                        Threading.Thread.Sleep(limit)
-                    Next
+            If Not Chan.OutgoingMsgQueue.IsEmpty Then
+                Dim limit As Decimal = 0
+                If Chan.vBot._mod = True Then
+                    limit = 301
+                Else
+                    limit = 1501
                 End If
-            Else
-                bgMsgs.CancelAsync()
+                For Each msg In Chan.OutgoingMsgQueue.ToList
+                    botClient.SendMessage("#" & Chan.vCaster.login, msg)
+                    Chan.OutgoingMsgQueue.TryDequeue(msg)
+                    Threading.Thread.Sleep(limit)
+                Next
             End If
-            Threading.Thread.Sleep(1000)
+            If bgMain.CancellationPending = False Then Threading.Thread.Sleep(100)
         Loop
         e.Cancel = True
     End Sub

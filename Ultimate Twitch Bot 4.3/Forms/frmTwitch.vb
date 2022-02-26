@@ -14,9 +14,7 @@
 
     Private Sub btnBot_Click(sender As Object, e As EventArgs) Handles btnBot.Click
         If txtBotOauth.Text = "" Then
-            Dim wbOauth As New frmBrowser("https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=o5lkyfwd92ozert9mfm1eoei0jdjffb&redirect_uri=http://seeingblue.us/blog/thank-using-ultimate-twitch-bot/&scope=user:read:email+channel:moderate+chat:edit+chat:read+whispers:read+whispers:edit", Me, True)
-            wbOauth.Show()
-            wbOauth.Focus()
+            Process.Start("https://seeingblue.us/tmi.php")
         Else
             Dim loweredStrg = txtBotOauth.Text.ToLower
             txtBotOauth.Text = loweredStrg.Replace("oauth:", "")
@@ -25,9 +23,7 @@
     End Sub
     Private Sub btnBroadcaster_Click(sender As Object, e As EventArgs) Handles btnBroadcaster.Click
         If txtBroadcasterOauth.Text = "" Then
-            Dim wbOauth As New frmBrowser("https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=o5lkyfwd92ozert9mfm1eoei0jdjffb&redirect_uri=http://seeingblue.us/blog/thank-using-ultimate-twitch-bot/&scope=user:read:email+channel:moderate+chat:edit+chat:read+whispers:read+whispers:edit+analytics:read:extensions+analytics:read:games+bits:read+channel:read:subscriptions+clips:edit+user:edit+user:edit:broadcast+user:read:broadcast", Me, False)
-            wbOauth.Show()
-            wbOauth.Focus()
+            Process.Start("https://seeingblue.us/tmi.php")
         Else
             Dim loweredStrg = txtBroadcasterOauth.Text.ToLower
             txtBroadcasterOauth.Text = loweredStrg.Replace("oauth:", "")

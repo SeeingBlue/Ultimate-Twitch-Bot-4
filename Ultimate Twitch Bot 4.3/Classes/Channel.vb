@@ -95,7 +95,7 @@ Public Class Channel
 
     End Sub
 
-    'Users joining via 353
+    'Users joining via 353/chatters
     Public Sub IrcViewerCheck(ByRef users() As String)
         Dim existViewers As New List(Of String)
         For Each user In users

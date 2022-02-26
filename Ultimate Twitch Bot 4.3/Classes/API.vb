@@ -7,7 +7,7 @@ Imports System.Text
 Imports System.Collections.Concurrent
 
 Public Class API
-    Private Client_ID As String = "o5lkyfwd92ozert9mfm1eoei0jdjffb"
+    Private Client_ID As String = "nuwijak695ht13nw8cl4a1d0qaj0xq4"
     Private Accept As String = "application/vnd.twitchtv.v5+json"
     Private lastapi As Date = Now
     Private lastGameUpdate As Date = Now
