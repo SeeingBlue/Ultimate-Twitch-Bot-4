@@ -210,6 +210,7 @@ Public Class SQL
             param.Value = .CurrencyName
             sqLcommand.Parameters.Add(param)
         End With
+        sqLcommand.ExecuteNonQuery()
         sqLtransaction.Commit()
         sqLconnect.Close()
     End Sub
