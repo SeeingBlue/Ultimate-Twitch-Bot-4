@@ -3,12 +3,14 @@ Public Class frmCommands
     Private Property chan As Channel
     Private Property activeCmd As Command
     Private Property _frmVariables As frmVariables
+    Private Property activeTxtField As TextBox
     Sub New(_chan As Channel)
         chan = _chan
         ' This call is required by the designer.
         InitializeComponent()
         ' Add any initialization after the InitializeComponent() call.
         RefreshCmds()
+        activeTxtField = txtDescription
     End Sub
 
     Private Sub RefreshCmds()
@@ -20,6 +22,10 @@ Public Class frmCommands
             lvi.Group = lvCommands.Groups.Item(cmd.Value.Group)
             lvCommands.Items.Add(lvi)
         Next
+    End Sub
+
+    Public Sub ReceiveVar(v As String)
+        activeTxtField.Text = activeTxtField.Text & "[" & v & "]"
     End Sub
 
     Private Sub lvCommands_SelectedIndexChanged(sender As Object, e As EventArgs) Handles lvCommands.SelectedIndexChanged
@@ -58,15 +64,19 @@ Public Class frmCommands
 
     Private Sub btnVariables_Click(sender As Object, e As EventArgs) Handles btnVariables.Click
         If Not IsNothing(activeCmd) Then
-            OpenVariables()
+            OpenVariables(activeCmd.Variables)
+        Else
+            Dim defaultVars As New List(Of String)
+            For Each v In chan.Variables
+                defaultVars.Add(v.Key)
+            Next
+            OpenVariables(defaultVars)
         End If
     End Sub
 
-    Private Sub OpenVariables()
-        If IsNothing(_frmVariables) Then
-            _frmVariables = New frmVariables(chan, activeCmd.Variables)
-        ElseIf _frmVariables.IsDisposed Then
-            _frmVariables = New frmVariables(chan, activeCmd.Variables)
+    Private Sub OpenVariables(v As List(Of String))
+        If IsNothing(_frmVariables) OrElse _frmVariables.IsDisposed Then
+            _frmVariables = New frmVariables(chan, v)
         End If
         _frmVariables.Show()
         _frmVariables.Focus()
@@ -127,10 +137,6 @@ Public Class frmCommands
         RefreshCmds()
     End Sub
 
-    Private Sub mnulbDel_Click(sender As Object, e As EventArgs) Handles mnulbDel.Click
-
-    End Sub
-
     Private Sub btnPermAdd_Click(sender As Object, e As EventArgs) Handles btnPermAdd.Click
         If Not txtPerms.Text = "" Then
             If chan.existingLogins.ContainsKey(txtPerms.Text.ToLower) Then
@@ -145,6 +151,29 @@ Public Class frmCommands
                 MsgBox("Account not found.", MsgBoxStyle.OkCancel, "Error")
             End If
             txtPerms.Clear()
+        End If
+    End Sub
+
+    Private Sub txtDescription_TextChanged(sender As Object, e As EventArgs) Handles txtDescription.GotFocus
+        activeTxtField = txtDescription
+    End Sub
+
+    Private Sub txtpResponse_TextChanged(sender As Object, e As EventArgs) Handles txtpResponse.GotFocus
+        activeTxtField = txtpResponse
+    End Sub
+
+    Private Sub txtnResponse_TextChanged(sender As Object, e As EventArgs) Handles txtnResponse.GotFocus
+        activeTxtField = txtnResponse
+    End Sub
+
+    Private Sub txteResponse_TextChanged(sender As Object, e As EventArgs) Handles txteResponse.GotFocus
+        activeTxtField = txteResponse
+    End Sub
+
+    Private Sub frmCommands_Load(sender As Object, e As EventArgs) Handles MyBase.Closing
+        If IsNothing(_frmVariables) OrElse _frmVariables.IsDisposed Then
+        Else
+            _frmVariables.Close()
         End If
     End Sub
 End Class

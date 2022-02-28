@@ -7,7 +7,7 @@
     },
     "run=": {
       "Variable": "run=",
-      "Description": "When used in a response it will run a specified file."
+      "Description": "When used in a response it will run a specified file/command. Do not let viewers create their own run commands for your safety."
     },
     "txtfile=": {
       "Variable": "txtfile=",
